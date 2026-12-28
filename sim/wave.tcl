@@ -12,11 +12,9 @@ if {$so_song == 0} {
     } else {
         add_wave /tb_uart_crypto_top/uart_rx
         add_wave -radix hex /tb_uart_crypto_top/byte_gui
-        add_wave -radix hex /tb_uart_crypto_top/byte_khoa
         add_wave -radix hex /tb_uart_crypto_top/dap_an
         add_wave /tb_uart_crypto_top/uart_tx
         add_wave -radix hex /tb_uart_crypto_top/byte_nhan
-        add_wave /tb_uart_crypto_top/so_loi
     }
 }
 
